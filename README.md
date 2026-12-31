@@ -45,7 +45,7 @@
 
 ## 📱 App Icon, Splash Screen & PWA Manifest
 
-โปรเจกต์รองรับการติดตั้งเป็น **PWA (Progressive Web App)** บนมือถือ (iOS / Android) และเดสก์ท็อปผ่าน [](manifest.webmanifest) และ [](sw.js)
+โปรเจกต์รองรับการติดตั้งเป็น **PWA (Progressive Web App)** บนมือถือ (iOS / Android) และเดสก์ท็อปผ่าน [`manifest.webmanifest`](manifest.webmanifest) และ [`sw.js`](sw.js)
 
 | App Icon (1024×1024) | App Splash / Store Banner (1280×720) |
 | :---: | :---: |
