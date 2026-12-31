@@ -40,3 +40,13 @@
 | ดีไซน์กระดาน (Chessboard) | สนามประลอง (Arena) |
 | :---: | :---: |
 | ![Chessboard Design](assets/dark_fantasy_chessboard_design.jpg) | ![Arena Scene](assets/dark_fantasy_arena_scene.jpg) |
+
+---
+
+## 📱 App Icon, Splash Screen & PWA Manifest
+
+โปรเจกต์รองรับการติดตั้งเป็น **PWA (Progressive Web App)** บนมือถือ (iOS / Android) และเดสก์ท็อปผ่าน [](manifest.webmanifest) และ [](sw.js)
+
+| App Icon (1024×1024) | App Splash / Store Banner (1280×720) |
+| :---: | :---: |
+| <img src="assets/app_icon_1024.png" width="220" alt="Han Chess App Icon" /> | ![Han Chess Splash](assets/app_splash_banner.jpg) |

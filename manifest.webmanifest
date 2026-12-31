@@ -1,0 +1,58 @@
+{
+  "name": "Han Chess — Dark Fantasy 3D Chess",
+  "short_name": "Han Chess",
+  "description": "เกมหมากรุกฝรั่ง 3D แนว Dark Fantasy (The Radiant Order vs The Obsidian Legion) พร้อมท่า Action VFX เวลากินศัตรู เล่นได้ 2 คน หรือแข่งกับบอท AI ปรับความยากได้ 4 ระดับ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#100e14",
+  "theme_color": "#100e14",
+  "lang": "th",
+  "categories": ["games", "board", "strategy"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./assets/app_splash_banner.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Han Chess — Dark Fantasy 3D Action Chess Arena"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "เล่นโหมด 3D Action",
+      "short_name": "3D Chess",
+      "description": "เปิดสนามประลองหมากรุก 3D พร้อมเอฟเฟกต์โจมตี",
+      "url": "./index.html",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "เล่นโหมด 2D Arena",
+      "short_name": "2D Chess",
+      "description": "เปิดกระดานหมากรุก 2D คลาสสิกและแฟนตาซี",
+      "url": "./chess-2d.html",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

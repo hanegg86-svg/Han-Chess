@@ -4,6 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dark Fantasy Chess 3D — Action Arena</title>
+  <meta name="theme-color" content="#100e14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Han Chess" />
+  <meta property="og:title" content="Han Chess — Dark Fantasy 3D Action Chess" />
+  <meta property="og:description" content="เกมหมากรุกฝรั่ง 3D แนว Dark Fantasy พร้อมท่า Action VFX เล่นได้ 2 คน หรือแข่งกับบอท AI 4 ระดับ" />
+  <meta property="og:image" content="./assets/app_splash_banner.jpg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     :root {
@@ -1567,6 +1577,12 @@ document.querySelectorAll('.cam-preset').forEach(btn => {
 syncControls();
 applyCamera();
 renderAll();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
 </script>
 </body>
 </html>
